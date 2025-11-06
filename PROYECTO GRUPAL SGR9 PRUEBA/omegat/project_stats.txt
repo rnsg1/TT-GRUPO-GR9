@@ -1,0 +1,14 @@
+6/11/25, 20:11
+Estadísticas del proyecto
+
+                  	Segmentos	Palabras	Caracteres (sin espacios)	Caracteres (con espacios)	#Archivos	
+Total:            	     1092	   11870	                    63504	                    74716	        1	
+Pendientes:       	     1092	   11870	                    63504	                    74716	        1	
+Únicos:           	     1053	   11697	                    63212	                    74274	        1	
+Pendientes únicos:	     1053	   11697	                    63212	                    74274	        1	
+
+
+Estadísticas por archivo individual:
+
+Nombre de archivo                 	Total de segmentos	Segmentos pendientes	Segmentos únicos	Segmentos únicos pendientes	Total palabras	Palabras pendientes	Palabras únicas	Palabras únicas pendientes	Total caracteres (sin espacios)	Caracteres pendientes (sin espacios)	Caracteres únicos (sin espacios)	Caracteres únicos pendientes (sin espacios)	Total Caracteres (con espacios)	Caracteres pendientes (con espacios)	Caracteres únicos (con espacios)	Caracteres únicos pendientes (con espacios)	
+texto-del-trabajo-en-grupo-eco.txt	              1092	                1092	            1053	                       1053	         11870	              11870	          11697	                     11697	                          63504	                               63504	                           63212	                                      63212	                          74716	                               74716	                           74274	                                      74274	
